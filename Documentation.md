@@ -64,4 +64,4 @@ once initialized it return a object with following keys
                                                                            //it should return an array which contains 
                                                                            //suggestions 
                     }`   
-                    **note** : for more better understanding please see the demo's index.html file.
+                    **note** : for more better understanding please see the index.html file.
